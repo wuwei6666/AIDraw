@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[57121,[],""]
+3:I[74581,[],""]
+4:I[84317,["7177","static/chunks/app/layout-02ab0cb8357730bd.js"],"Analytics"]
+:HL["/Users/tangwuwei/Desktop/github/smart-excalidraw-next/out/_next/static/css/94956b2cde1d62a4.css","style"]
+0:{"buildId":"3BGSdTbCftwzI6hUY5mCZ","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Users/tangwuwei/Desktop/github/smart-excalidraw-next/out/_next/static/css/94956b2cde1d62a4.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"__variable_13f4ac __variable_8d5c44 antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}],["$","$L4",null,{}]]}]}]]}],"loading":null,"isPartial":false}
