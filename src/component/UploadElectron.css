@@ -1,0 +1,19 @@
+.fileinput-button {   
+    position: relative;   
+    display: inline-block;   
+    overflow: hidden;   
+    background-color: #165DFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+}   
+.fileinput-button input{   
+    position:absolute;   
+    right: 0px;   
+    top: 0px;   
+    opacity: 0;   
+    -ms-filter: 'alpha(opacity=0)';   
+    font-size: 200px;   
+  
+}  
