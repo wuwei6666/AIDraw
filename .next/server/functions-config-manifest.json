@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/mermaid": {
+      "maxDuration": 60
+    },
+    "/api/excalidraw": {
+      "maxDuration": 60
+    },
+    "/api/models": {
+      "maxDuration": 30
+    },
+    "/api/kroki": {
+      "maxDuration": 60
+    },
+    "/api/plantuml": {
+      "maxDuration": 60
+    },
+    "/api/graphviz": {
+      "maxDuration": 60
+    },
+    "/api/chat": {
+      "maxDuration": 300
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "/api/kroki/render/route": "/api/kroki/render",
+  "/api/plantuml/render/route": "/api/plantuml/render",
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/api/mermaid/route": "/api/mermaid",
+  "/api/kroki/route": "/api/kroki",
+  "/api/models/route": "/api/models",
+  "/api/plantuml/route": "/api/plantuml",
+  "/api/chat/route": "/api/chat",
+  "/api/graphviz/route": "/api/graphviz",
+  "/api/excalidraw/route": "/api/excalidraw",
+  "/graphviz/page": "/graphviz",
+  "/kroki/page": "/kroki",
+  "/mermaid/page": "/mermaid",
+  "/excalidraw/page": "/excalidraw",
+  "/page": "/",
+  "/plantuml/page": "/plantuml"
+}

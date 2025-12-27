@@ -1,176 +1,178 @@
-# Smart Excalidraw
+# AI Smart Draw
 
-> **Draw Professional Charts with Natural Language**
+English | [中文](README.md)
 
-## 🌐 Online Website
-Visit our online website to use directly: https://smart-excalidraw.aizhi.site/
+An intelligent diagramming application built with Next.js that harnesses the power of AI to create and manipulate various types of diagrams including Draw.io (diagrams.net), Mermaid, PlantUML, Excalidraw, and over 20 other diagram formats through natural language commands.
 
-## 📸 Preview
-Operation Interface
-<img width="2330" height="1255" alt="Smart Excalidraw Preview" src="https://github.com/user-attachments/assets/5319ad5c-c507-42e0-b67a-e9dfb2d7ecfa" />
-Technical Architecture Diagram
-<img width="1920" height="1134" alt="Untitled-2025-11-03-1105" src="https://github.com/user-attachments/assets/d2e01c4e-d300-4c20-bd98-d056e4f02102" />
-Infographic
-<img width="2183" height="828" alt="Untitled-2025-11-03-1054" src="https://github.com/user-attachments/assets/0e46e8da-fe64-40a9-911b-f6c0e5589bae" />
+🔗 **Live Demo**:
+- https://ai-smart-draw.vercel.app/
 
-## ✨ Core Features
+![de5e647f-a83a-4b28-bd56-b449f587e472.png](public/de5e647f-a83a-4b28-bd56-b449f587e472.png)
+![01669c29-60a7-4777-af14-0982d6c6daa8.png](public/01669c29-60a7-4777-af14-0982d6c6daa8.png)
+![409fd263-800f-4183-8df9-71691307633c.png](public/409fd263-800f-4183-8df9-71691307633c.png)
+![6dd5b5c1-1e25-4d33-a45f-d10eb0fbb804.png](public/6dd5b5c1-1e25-4d33-a45f-d10eb0fbb804.png)
+![7736141c-e820-450d-8260-5f5b0c846388.png](public/7736141c-e820-450d-8260-5f5b0c846388.png)
+![e59f7980-ac2f-4c57-b9a7-8b7c75feed58.png](public/e59f7980-ac2f-4c57-b9a7-8b7c75feed58.png)
 
-### 🎯 AI-Powered, Outstanding Results
-Powered by advanced large language models to understand your requirements and generate professional-grade charts with clear structure and logical layout.
+## 🌟 Key Features
 
-### 🔗 Innovative Connection Algorithm
-Featuring a proprietary intelligent arrow optimization algorithm that automatically calculates optimal connection points, ensuring charts are well-organized and logically clear, eliminating messy line crossings.
+- **AI-Powered Diagram Creation**: Transform natural language descriptions into professional diagrams
+- **Multi-Format Support**: Work with Draw.io XML, Mermaid, PlantUML, Excalidraw, and 20+ other formats via Kroki
+- **Intelligent Editing**: Modify existing diagrams through conversational AI prompts
+- **Real-time Preview**: See changes as you interact with the AI
+- **Version History**: Track and restore previous versions of your diagrams
+- **Collapsible Chat Panel**: Expand or collapse the chat interface to maximize workspace
+- **Flexible Rendering**: Multiple rendering options with fallback mechanisms
+- **Model Configuration**: Customize AI models directly from the browser
 
-### 📊 Rich Chart Types
-Supports 20+ chart types, including flowcharts, architecture diagrams, sequence diagrams, ER diagrams, mind maps, and more. AI can also automatically select the most suitable chart type based on your description.
+## 🎯 Supported Diagram Types
 
-### 🎨 Perfect Excalidraw Integration
-Generated charts are fully based on Excalidraw format, allowing free editing, style adjustments, and detail additions on the canvas—achieving the perfect combination of AI generation and manual refinement.
+### Draw.io (diagrams.net)
+Create and edit professional flowcharts, process diagrams, and complex visualizations using AI-powered XML generation and modification.
 
-### ⚡ Ready to Use
-Simply configure an AI API key to get started, no complex environment setup required. All configurations are stored locally in your browser for privacy and security.
+### Mermaid
+Generate flowcharts, sequence diagrams, Gantt charts, and more with live SVG previews in a dedicated workspace.
 
-### 🌍 Multi-Language Support
-Now supports both Chinese and English interfaces, making it accessible to a global audience.
+### PlantUML
+Create UML diagrams with a built-in rendering proxy that supports plantuml.com, kroki.io, or custom endpoints.
 
-## 🚀 Quick Start
+### Excalidraw
+Freehand-style sketching combined with AI assistance for organic diagram creation.
 
-### Option 1: Use Access Password
+### Kroki (20+ Formats)
+Generate diagrams in various formats using the kroki.io service with a single interface. Supports:
 
-If the server administrator has configured an access password, you can directly use the server-side LLM configuration without providing your own API Key:
+- **PlantUML**: UML diagrams, activity diagrams, sequence diagrams, etc.
+- **Mermaid**: Flowcharts, sequence diagrams, Gantt charts, etc.
+- **BPMN**: Business Process Modeling Notation for workflow diagrams
+- **Graphviz**: Graph visualization and network diagrams
+- **BlockDiag**: Block diagrams
+- **C4-PlantUML**: Software architecture diagrams
+- **Ditaa**: ASCII art to image conversion
+- **Erd**: Entity relationship diagrams
+- **Vega/Vega-Lite**: Data visualizations
+- **And 15+ more formats**
 
-1. Click the **"Access Password"** button in the top right corner
-2. Enter the access password provided by the administrator
-3. Click **"Validate Password"** to test the connection
-4. Check **"Enable Access Password"** and save
+## 🛠 How It Works
 
-Once enabled, the application will prioritize the server-side configuration, and you can start creating without configuring your own API Key!
+AI Smart Draw leverages modern web technologies to bridge natural language and diagrammatic representations:
 
-### Option 2: Configure Your Own AI
+- **Next.js App Router**: Fast, modern React framework with server-side rendering
+- **AI SDK Integration**: Seamless communication with OpenAI-compatible APIs
+- **Context-Aware Prompts**: Intelligent prompt engineering for each diagram type
+- **Real-time Streaming**: Instant feedback with streaming responses
+- **Format-Specific Tools**: Dedicated tools for each diagram format (`display_mermaid`, `display_plantuml`, etc.)
 
-1. Click the **"Configure LLM"** button in the top right corner
-2. Select provider type (OpenAI or Anthropic)
-3. Enter your API Key
-4. Select model (**Highly recommend claude-sonnet-4.5** for best results)
-5. Save configuration
+The application converts your natural language requests into structured diagram code, which is then rendered in real-time.
 
-That's it! You're ready to start creating.
+## 🚀 Getting Started
 
-### Step 2: Create Charts
+### Prerequisites
+- Node.js 18+
+- npm or yarn
 
-Describe your needs in natural language in the input box, for example:
-- "Draw a user login flowchart"
-- "Create a microservices architecture diagram including gateway, authentication service, and business services"
-- "Design a database ER diagram for an e-commerce system"
+### Installation
 
-AI will automatically generate the chart, which you can directly edit and adjust on the canvas.
-
-## 💻 Local Deployment
-
-If you want to run the project locally:
-
+1. Clone the repository:
 ```bash
-# Clone the project
-git clone https://github.com/liujuntao123/smart-excalidraw-next.git
-cd smart-excalidraw-next
-
-# Install dependencies
-pnpm install
-
-# Start development server
-pnpm dev
+git clone https://github.com/shenpeiheng/ai-smart-draw.git
+cd ai-smart-draw
 ```
 
-Visit http://localhost:3000 to start using.
-
-### Configure Server-Side LLM (Optional)
-
-If you want to provide a unified LLM configuration for users and avoid requiring them to obtain their own API Keys, you can configure the server-side access password feature:
-
-1. Copy the environment variables example file:
+2. Install dependencies:
 ```bash
-cp .env.example .env
+npm install
+# or
+yarn install
 ```
 
-2. Configure the following variables in `.env`:
+3. Create a `.env.local` file in the root directory. You can use `env.example` as a template:
 ```bash
-# Access password (users need to enter this password to use server-side LLM)
-ACCESS_PASSWORD=your-secure-password
-
-# LLM provider type (openai or anthropic)
-SERVER_LLM_TYPE=anthropic
-
-# API base URL
-SERVER_LLM_BASE_URL=https://api.anthropic.com/v1
-
-# API key
-SERVER_LLM_API_KEY=sk-ant-your-key-here
-
-# Model name
-SERVER_LLM_MODEL=claude-sonnet-4-5-20250929
+cp env.example .env.local
 ```
 
-3. Restart the development server, and users can use the server-configured LLM through the access password.
+Then update `.env.local` with your OpenAI credentials.
 
-**Benefits:**
-- Users don't need to apply for and configure their own API Keys
-- Centralized management of API usage and costs
-- Suitable for team or organizational internal use
-- Provide free trial experience to users
+### OpenAI Configuration
 
-## 🔧 Configuration
+- `OPENAI_API_KEY` (required): Secret key from your OpenAI account.
+- `OPENAI_MODEL` (optional): Defaults to `gpt-4o-mini`, override if you prefer another released variant.
+- `OPENAI_BASE_URL` (optional): Defaults to `https://api.openai.com/v1`; set this if you are self-hosting a proxy or gateway.
 
-### Supported LLM Providers
-- **OpenAI**: GPT-4, GPT-3.5 and other compatible models
-- **Anthropic**: Claude-3.5-Sonnet, Claude-3-Opus and other compatible models
+Example snippet:
+```bash
+OPENAI_API_KEY="sk-your-key"
+# OPENAI_MODEL="gpt-4o-mini"
+# OPENAI_BASE_URL="https://api.openai.com/v1"
+```
 
-### API Configuration
-1. Get API keys from your chosen provider
-2. Configure base URL (use default or custom endpoint)
-3. Select appropriate model
-4. All configurations are stored locally and securely
+#### Optional: Configure from the browser
 
-## ❓ Frequently Asked Questions
+- Click the **模型设置** button in any workspace header to override API Key, Base URL, or model for the current browser. Values are stored in `localStorage` and only sent to the server when you submit a chat request.
+- Leave any field blank to fall back to the server-side environment variables described above.
+- Use the **拉取列表** button to call the `/api/models` helper, which forwards the current credentials to `GET /models` and lists selectable model IDs.
 
-**Q: Which AI model is recommended?**
-A: **claude-sonnet-4.5** is highly recommended for best performance in understanding requirements and generating charts.
+4. Run the development server:
+```bash
+npm run dev
+```
 
-**Q: Is data secure?**
-A: All configuration information is stored only in your local browser and never uploaded to any servers.
+5. Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
+    - `/` -> Draw.io (XML workflows, diagram history, file upload)
+    - `/mermaid` -> Mermaid (live preview + definition card powered by your configured OpenAI-compatible model)
+    - `/plantuml` -> PlantUML (text-based diagrams with remote preview)
+    - `/excalidraw` -> Excalidraw (freeform canvas powered by the same model)
+    - `/kroki` -> Kroki (multi-format diagrams powered by kroki.io)
+    - `/graphviz` -> Graphviz (graph visualization diagrams powered by kroki.io)
 
-**Q: What chart types are supported?**
-A: Supports 20+ types including flowcharts, architecture diagrams, sequence diagrams, ER diagrams, mind maps, network topology diagrams, etc. AI will automatically select the most suitable type.
+## 🌐 User Interface Features
 
-**Q: Can generated charts be modified?**
-A: Absolutely! After generation, you can freely edit on the Excalidraw canvas, including adjusting positions, modifying styles, adding elements, and more.
+### Collapsible Chat Panel
+- Toggle the chat panel to maximize your workspace
+- When collapsed, a floating button provides quick access to restore the chat panel
+- Smooth animations for a seamless user experience
 
-**Q: What is the access password feature?**
-A: The access password feature allows server administrators to configure a unified LLM. Users only need to enter the password to use it, without needing to apply for their own API Key. When access password is enabled, the server-side configuration takes priority over local configuration.
+### Responsive Design
+- Optimized for desktop and laptop usage
+- Mobile-friendly interface with appropriate messaging
 
-**Q: What is the priority between access password and local configuration?**
-A: If access password is enabled, the system will prioritize the server-side LLM configuration. Local configured API Keys will only be used when access password is not enabled.
+### Unified Navigation
+- Easy switching between different diagram types
+- Consistent interface across all diagram workspaces
 
-**Q: Does it support multiple languages?**
-A: Yes! The interface now supports both Chinese and English, with automatic language detection based on browser settings.
+## 🚀 Deployment
 
-## 🛠️ Tech Stack
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new) from the creators of Next.js.
 
-Next.js 16 · React 19 · Excalidraw · Tailwind CSS 4 · Monaco Editor · next-intl
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
-## 🌐 Internationalization
+Or you can deploy by this button.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fshenpeiheng%2Fai-smart-draw)
 
-This project supports multiple languages:
-- 🇨🇳 Chinese (Simplified) - Default
-- 🇺🇸 English
+## 📁 Project Structure
 
-Language is automatically detected based on your browser settings, or you can access different language versions:
-- Chinese: `http://localhost:3000/zh`
-- English: `http://localhost:3000/en`
+```
+app/                  # Next.js application routes and pages
+  api/                # API routes for different diagram types
+  [diagram-type]/     # Individual pages for each diagram type
+components/           # React components
+  ui/                 # Reusable UI components
+  [feature]/          # Feature-specific components
+contexts/             # React context providers
+lib/                  # Utility functions and helpers
+public/               # Static assets including example images
+```
+
+## ✅ TODOs
+
+- [x] Allow the LLM to modify the XML instead of generating it from scratch everytime.
+- [x] Improve the smoothness of shape streaming updates.
+- [x] Add collapsible chat panel for better workspace utilization.
 
 ## 📄 License
 
-MIT License
+This project is licensed under the MIT License.
 
----
+## ⭐ Star History
 
-**Draw Professional Charts with Natural Language** - Making visual creation simple again
+[![Star History Chart](https://api.star-history.com/svg?repos=shenpeiheng/ai-smart-draw&type=date&legend=top-left)](https://www.star-history.com/#shenpeiheng/ai-smart-draw&type=date&legend=top-left)

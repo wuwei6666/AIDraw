@@ -1,0 +1,1 @@
+"use strict";exports.id=7022,exports.ids=[7022],exports.modules={47022:(a,b,c)=>{c.d(b,{createArchitectureServices:()=>d.S});var d=c(21328);c(64196)}};
